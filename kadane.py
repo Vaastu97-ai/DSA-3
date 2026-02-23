@@ -21,3 +21,7 @@ def kadane(arr):
             end = i
 
     return max_sum, arr[start : end+1]
+
+arr = list(map(int , input("Enter the array elements :").split()))
+
+print("The maximum sum is :",kadane(arr))
